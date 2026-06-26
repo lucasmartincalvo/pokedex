@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokedex</title>
+    <link rel="stylesheet" href="estilo_pokedex.css">
+</head>
+<body>
+    <div class="contenedor-input">
+        <input class="input"  id="pokemon" placeholder="Escriba el pokemon que busca"> 
+        <button class="btn" id="buscar" onclick="buscarPokemon()">Buscar</button>
+    </div>
+    <div class="mostrar-ocultar">
+    <button class="mostrar-favoritos" id="mostrar" onclick="mostrarFavoritos()">Mostrar Favoritos</button>
+    <button class="ocultar-favoritos" id="ocultar" onclick="ocultarFavoritos()">Ocultar Favoritos</button>
+    <button class="vaciar-favoritos" onclick="vaciarFavoritos()">Vaciar Favoritos</button>
+    </div>
+    <div class="caja-todos-favoritos" id="favoritos"></div>
+    <div id="contenedor-cartas" class="contenedor-cartas" style="display: none;"> 
+    </div>
+
+    <script src="srcipt_pokedex.js"></script>
+</body>
+</html>
